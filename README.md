@@ -103,6 +103,7 @@ Model View ViewModel
 ### Repos
 
 - [swift-composable-architecture](https://github.com/pointfreeco/swift-composable-architecture) A library for building applications in a consistent and understandable way, with composition, testing, and ergonomics in mind.
+- [OpenCodex](https://github.com/mjmkk/opencodex) - Native iOS app + self-hosted Node.js backend using The Composable Architecture (TCA) to run Claude/Codex AI from an iPhone — real-time chat, remote terminal, and file browser
 
 # Clean Architecture
 
