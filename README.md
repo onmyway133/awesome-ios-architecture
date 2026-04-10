@@ -31,6 +31,7 @@ Content
 - [Best Practices](#best-practices)
 
 
+- [Gitstar](https://dev.gitstar.ai?utm_medium=github_readme&utm_source=awesome_list&utm_campaign=onmyway133_awesome-ios-architecture) - Follow developers on GitHub and get a feed of what they star and build.
 # MVC
 Model View Controller
 
